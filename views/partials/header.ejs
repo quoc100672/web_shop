@@ -1,42 +1,94 @@
-<header class="header">
-    <nav class="navbar">
+<header class="header-minimal">
+    <nav class="navbar-minimal">
         <div class="container">
-            <div class="nav-brand">
-                <a href="/" class="logo">
-                    <i class="fas fa-shopping-cart"></i>
-                    SalesWeb
-                </a>
+            <div class="nav-content">
+                <!-- Logo -->
+                <div class="nav-brand">
+                    <a href="/" class="logo-minimal">
+                        <i class="fas fa-bolt"></i>
+                        <span>SalesWeb</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Search (hidden on mobile) -->
+                <div class="nav-search desktop-only">
+                    <form action="/products" method="GET" class="nav-search-form">
+                        <div class="nav-search-group">
+                            <i class="fas fa-search"></i>
+                            <input 
+                                type="text" 
+                                name="search" 
+                                placeholder="Search products..." 
+                                class="nav-search-input"
+                            >
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Navigation Links -->
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list-minimal">
+                        <li class="nav-item">
+                            <a href="/" class="nav-link-minimal">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="/products" class="nav-link-minimal">
+                                Products <i class="fas fa-chevron-down"></i>
+                            </a>
+                            <div class="dropdown-content">
+                                <a href="/products">All Products</a>
+                                <a href="/category/computers">Computers</a>
+                                <a href="/category/phones">Smartphones</a>
+                                <a href="/category/audio">Audio</a>
+                                <a href="/category/accessories">Accessories</a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/about" class="nav-link-minimal">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/contact" class="nav-link-minimal">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Right Side Actions -->
+                <div class="nav-actions">
+                    <button class="nav-search-toggle mobile-only" id="searchToggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="#" class="nav-action-btn">
+                        <i class="fas fa-heart"></i>
+                        <span class="nav-badge">0</span>
+                    </a>
+                    <a href="#" class="nav-action-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="nav-badge">0</span>
+                    </a>
+                    <button class="nav-toggle" id="navToggle">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
             </div>
             
-            <div class="nav-menu" id="navMenu">
-                <ul class="nav-list">
-                    <li class="nav-item">
-                        <a href="/" class="nav-link">
-                            <i class="fas fa-home"></i> Home
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="/products" class="nav-link">
-                            <i class="fas fa-box"></i> Products
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="/about" class="nav-link">
-                            <i class="fas fa-info-circle"></i> About
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="/contact" class="nav-link">
-                            <i class="fas fa-envelope"></i> Contact
-                        </a>
-                    </li>
-                </ul>
-            </div>
-            
-            <div class="nav-toggle" id="navToggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+            <!-- Mobile Search -->
+            <div class="mobile-search" id="mobileSearch">
+                <form action="/products" method="GET" class="mobile-search-form">
+                    <div class="mobile-search-group">
+                        <i class="fas fa-search"></i>
+                        <input 
+                            type="text" 
+                            name="search" 
+                            placeholder="Search products..." 
+                            class="mobile-search-input"
+                        >
+                        <button type="button" class="mobile-search-close" id="searchClose">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </form>
             </div>
         </div>
     </nav>
